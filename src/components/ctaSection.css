@@ -197,9 +197,26 @@
   .features-page .cta-section .cta-image-wrap {
     margin-top: 0 !important;
     padding-bottom: 0 !important;
+    background: #2563eb !important;
+    overflow: hidden !important;
+    position: relative !important;
+    line-height: 0 !important;
+    font-size: 0 !important;
   }
 
   .features-page .cta-section .cta-image {
-    margin-bottom: 0 !important;
+    margin-bottom: -26px !important;
+    clip-path: inset(0 0 28px 0) !important;
+  }
+
+  .features-page .cta-section .cta-image-wrap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 14px;
+    background: #2563eb;
+    pointer-events: none;
   }
 }

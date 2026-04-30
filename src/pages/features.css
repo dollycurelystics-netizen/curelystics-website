@@ -11,9 +11,9 @@
 	.features-hero{margin-top:0}
 }
 
-@media (max-width:420px){
+/* @media (max-width:420px){
 	.features-page{margin:50px auto -28px}
-}
+} */
 
 .features-hero{
 	/* Make the hero visually full-bleed while preserving inner page padding */
