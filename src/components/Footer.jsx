@@ -16,7 +16,7 @@ export default function Footer(){
           <div className="sf-social">
             <a href="#" aria-label="facebook" className="sf-icon"><img src={facebookIcon} alt="facebook"/></a>
             <a href="#" aria-label="twitter" className="sf-icon"><img src={twitterIcon} alt="twitter"/></a>
-            <a href="#" aria-label="linkedin" className="sf-icon"><img src={linkedinIcon} alt="linkedin"/></a>
+            <a href="https://www.linkedin.com/company/curelystics-technologies" target="_blank" rel="noopener noreferrer" aria-label="linkedin" className="sf-icon"><img src={linkedinIcon} alt="linkedin"/></a>
             <a href="#" aria-label="instagram" className="sf-icon"><img src={instagramIcon} alt="instagram"/></a>
           </div>
         </div>

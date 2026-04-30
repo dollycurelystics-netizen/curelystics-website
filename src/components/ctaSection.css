@@ -188,4 +188,18 @@
     /* zero bottom padding to let image sit flush */
     overflow: visible !important;
   }
+
+  .features-page .cta-section .cta-content {
+    margin: 0 0 16px 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .features-page .cta-section .cta-image-wrap {
+    margin-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .features-page .cta-section .cta-image {
+    margin-bottom: 0 !important;
+  }
 }
