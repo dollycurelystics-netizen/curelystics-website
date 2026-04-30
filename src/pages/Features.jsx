@@ -53,7 +53,7 @@ export default function Features() {
   const navigate = useNavigate()
 
   const handleGetStarted = () => {
-    navigate('/contact')
+    navigate('/#contact')
   }
 
   return (
