@@ -7,7 +7,10 @@
 }
 
 @media (max-width:900px){
-	.features-page{margin:0 auto -48px}
+	.features-page{
+		margin:0 auto -48px;
+		padding-top:76px;
+	}
 	.features-hero{margin-top:0}
 }
 
@@ -357,6 +360,10 @@
 }
 
 @media (max-width: 420px){
+	.features-page{
+		padding-top:72px;
+	}
+
 	.features-hero-copy{
 		padding-left: 0;
 	}
