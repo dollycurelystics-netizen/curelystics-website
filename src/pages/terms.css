@@ -238,7 +238,7 @@
 
 @media (max-width: 768px) {
   .terms-page {
-    padding: 90px var(--page-side) 48px;
+    padding: 112px var(--page-side) 48px;
   }
 
   .services-grid {

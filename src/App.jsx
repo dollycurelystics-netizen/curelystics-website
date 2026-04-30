@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import React, { useEffect, useLayoutEffect } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -17,10 +17,19 @@ import Security from './pages/Security'
 function AnimatedRoutes(){
 	const location = useLocation()
 
-	// Scroll to top on every route change
-	useEffect(() => {
-		window.scrollTo(0, 0)
-	}, [location.pathname])
+	// Force scroll to top on route change (except explicit hash targets)
+	useLayoutEffect(() => {
+		if (location.hash) return
+
+		const setTop = () => {
+			window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+			document.documentElement.scrollTop = 0
+			document.body.scrollTop = 0
+		}
+
+		setTop()
+		requestAnimationFrame(setTop)
+	}, [location.pathname, location.search, location.hash])
 
 	// Redirect /contact to / and scroll to #contact
 	useEffect(() => {
@@ -62,6 +71,10 @@ function AnimatedRoutes(){
 
 export default function App(){
 	useEffect(() => {
+		if ('scrollRestoration' in window.history) {
+			window.history.scrollRestoration = 'manual'
+		}
+
 		let rafId = 0
 		let latestScrollY = 0
 

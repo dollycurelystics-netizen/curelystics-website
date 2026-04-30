@@ -219,7 +219,7 @@
 
 @media (max-width: 600px) {
   .security-header {
-    padding: 90px var(--page-side) 32px;
+    padding: 112px var(--page-side) 32px;
   }
 
   .security-header h1 {
